@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# original full-size images (kept locally by scripts/optimize-images.mjs, never deployed)
+/.image-originals/
